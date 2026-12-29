@@ -23,7 +23,6 @@ jupyter notebook FacialDetection.ipynb
 ## Notes
 
 - Sample photos are used for demonstration only and belong to their respective owners.
-- The Haar cascade XML files must be next to the notebook. They are not in this folder; copy them from https://github.com/opencv/opencv/tree/4.x/data/haarcascades.
 
 ## Files
 
@@ -45,3 +44,8 @@ jupyter notebook FacialDetection.ipynb
 - `Images/qXeBcOt.jpg`
 - `Images/ronmessi.jpeg`
 - `Images/solvay_conference.jpg`
+- `README.md`
+- `haarcascade_eye.xml`
+- `haarcascade_frontalface_default.xml`
+- `haarcascade_russian_plate_number.xml`
+- `requirements.txt`
